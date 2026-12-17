@@ -1,0 +1,10 @@
+{
+  "update_id": 100,
+  "message": {
+    "message_id": 10,
+    "date": 1799999995,
+    "chat": {"id": 456, "type": "private"},
+    "from": {"id": 456, "is_bot": false, "first_name": "Synthetic"},
+    "text": "This is a synthetic offline question, never sent to a service."
+  }
+}
