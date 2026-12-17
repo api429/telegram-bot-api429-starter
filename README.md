@@ -1,16 +1,28 @@
 # Telegram Bot + API429 Private Starter Pack (`POST /v1/chat/completions`)
 
+## Try it offline
+
+Replay a synthetic private message without contacting Telegram.
+
+```sh
+python3 -B verify_telegram_starter.py
+```
+
+![Excerpt from the offline run](offline-preview.png)
+
+[Open the guide](https://api429.com/integrations/telegram-bot?utm_source=github&utm_medium=readme&utm_campaign=telegram-bot-api429-starter&utm_content=quickstart)
+
 **Telegram-бот с ChatGPT, Claude и Gemini через API429** / **Private Python Telegram Bot Starter with API429 Gateway**
 
 Self-contained reference pack for running the fail-closed, stdlib-only Python 3.10+ Telegram bot (`public/examples/api429-telegram-private-bot.py` + `public/examples/api429-telegram-update-synthetic.json`) against the **API429** gateway (`https://gateway.api429.com/v1`).
 
 ## Canonical Links & Documentation
 
-- **RU Telegram Bot Integration Guide:** [https://api429.com/integrations/telegram-bot](https://api429.com/integrations/telegram-bot)
-- **EN Telegram Bot Integration Guide:** [https://api429.com/en/integrations/telegram-bot](https://api429.com/en/integrations/telegram-bot)
-- **Voice & TTS API Hub (`eleven_v4`):** [https://api429.com/tts-api](https://api429.com/tts-api)
-- **API Documentation & OpenAPI Spec:** [https://api429.com/docs](https://api429.com/docs)
-- **Model Catalog:** [https://api429.com/models](https://api429.com/models)
+- **RU Telegram Bot Integration Guide:** [https://api429.com/integrations/telegram-bot](https://api429.com/integrations/telegram-bot?utm_source=github&utm_medium=readme&utm_campaign=telegram-bot-api429-starter&utm_content=guide)
+- **EN Telegram Bot Integration Guide:** [https://api429.com/en/integrations/telegram-bot](https://api429.com/en/integrations/telegram-bot?utm_source=github&utm_medium=readme&utm_campaign=telegram-bot-api429-starter&utm_content=guide)
+- **Voice & TTS API Hub (`eleven_v4`):** [https://api429.com/tts-api](https://api429.com/tts-api?utm_source=github&utm_medium=readme&utm_campaign=telegram-bot-api429-starter&utm_content=guide)
+- **API Documentation & OpenAPI Spec:** [https://api429.com/docs](https://api429.com/docs?utm_source=github&utm_medium=readme&utm_campaign=telegram-bot-api429-starter&utm_content=guide)
+- **Model Catalog:** [https://api429.com/models](https://api429.com/models?utm_source=github&utm_medium=readme&utm_campaign=telegram-bot-api429-starter&utm_content=guide)
 
 ---
 

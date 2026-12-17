@@ -18,7 +18,7 @@ import subprocess
 import sys
 from typing import Any
 
-REPO_ROOT = Path(__file__).resolve().parents[4]
+REPO_ROOT = Path(__file__).resolve().parent
 BOT_SCRIPT_PATH = REPO_ROOT / "public/examples/api429-telegram-private-bot.py"
 SYNTHETIC_FIXTURE_PATH = REPO_ROOT / "public/examples/api429-telegram-update-synthetic.json"
 
